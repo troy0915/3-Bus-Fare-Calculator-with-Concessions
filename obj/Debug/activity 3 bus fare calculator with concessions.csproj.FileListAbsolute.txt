@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\activity 3 bus fare calculator with concessions\bin\Debug\activity 3 bus fare calculator with concessions.exe.config
+C:\Users\HP\source\repos\activity 3 bus fare calculator with concessions\bin\Debug\activity 3 bus fare calculator with concessions.exe
+C:\Users\HP\source\repos\activity 3 bus fare calculator with concessions\bin\Debug\activity 3 bus fare calculator with concessions.pdb
+C:\Users\HP\source\repos\activity 3 bus fare calculator with concessions\obj\Debug\activity 3 bus fare calculator with concessions.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\activity 3 bus fare calculator with concessions\obj\Debug\activity 3 bus fare calculator with concessions.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\activity 3 bus fare calculator with concessions\obj\Debug\activity 3 bus fare calculator with concessions.exe
+C:\Users\HP\source\repos\activity 3 bus fare calculator with concessions\obj\Debug\activity 3 bus fare calculator with concessions.pdb
